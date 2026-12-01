@@ -16,7 +16,7 @@
     "buildTranslations": "pnpm exec i18next-cli extract"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^7.0.8",
     "@tanstack/react-query": "^5.104.5",
     "@types/js-cookie": "^3.0.6",
     "bootstrap": "^5.3.8",
