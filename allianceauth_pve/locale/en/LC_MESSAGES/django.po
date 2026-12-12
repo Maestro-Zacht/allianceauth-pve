@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 13:56+0200\n"
+"POT-Creation-Date: 2026-12-12 15:46+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: allianceauth_pve/admin.py:32 allianceauth_pve/api/schema.py:252
+#: allianceauth_pve/admin.py:32 allianceauth_pve/api/schema.py:253
 msgid "Locking the roles setup requires exactly 1 roles setup."
 msgstr ""
 
@@ -44,69 +44,69 @@ msgid ""
 "You cannot reopen this project, another one with the same name is active."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:152
+#: allianceauth_pve/api/schema.py:153
 msgid "First site must be at least 1."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:155
+#: allianceauth_pve/api/schema.py:156
 msgid "Last site must not be before the first site."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:220 allianceauth_pve/api/schema.py:291
+#: allianceauth_pve/api/schema.py:221 allianceauth_pve/api/schema.py:292
 msgid "Name must be between 1 and 128 characters long."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:223 allianceauth_pve/api/schema.py:227
+#: allianceauth_pve/api/schema.py:224 allianceauth_pve/api/schema.py:228
 msgid "Tax rate must be between 0 and 100."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:232
+#: allianceauth_pve/api/schema.py:233
 msgid "The number of maximum daily setups must be non-negative."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:238
+#: allianceauth_pve/api/schema.py:239
 msgid ""
 "The minimum number of people required to count a setup valid must be non-"
 "negative."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:244
+#: allianceauth_pve/api/schema.py:245
 msgid "One or more entry buttons are invalid."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:248
+#: allianceauth_pve/api/schema.py:249
 msgid "One or more roles setups are invalid."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:294
+#: allianceauth_pve/api/schema.py:295
 msgid "An active project with this name already exists."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:297
+#: allianceauth_pve/api/schema.py:298
 msgid "Goal must be at least 1 ISK."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:315
+#: allianceauth_pve/api/schema.py:316
 msgid "Sale value must be a non-negative integer."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:318
+#: allianceauth_pve/api/schema.py:319
 msgid "Item has not been added in this rotation."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:340
+#: allianceauth_pve/api/schema.py:341
 msgid "Sales value must be a non-negative integer."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:382
+#: allianceauth_pve/api/schema.py:383
 msgid "Name must be between 1 and 64 characters long."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:384
+#: allianceauth_pve/api/schema.py:385
 msgid "Role names must be unique within the entry."
 msgstr ""
 
-#: allianceauth_pve/api/schema.py:389
+#: allianceauth_pve/api/schema.py:390
 msgid "Value must be non-negative."
 msgstr ""
 
