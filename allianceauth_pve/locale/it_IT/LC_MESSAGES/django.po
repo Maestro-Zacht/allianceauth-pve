@@ -2,25 +2,27 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
 # Matteo Ghia, 2024
 # mrCabez, 2026
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 15:46+0100\n"
+"POT-Creation-Date: 2026-12-12 16:49+0100\n"
 "PO-Revision-Date: 2024-09-26 14:27+0000\n"
 "Last-Translator: mrCabez, 2026\n"
-"Language-Team: Italian (Italy) (https://app.transifex.com/alliance-auth/teams/107430/it_IT/)\n"
+"Language-Team: Italian (Italy) (https://app.transifex.com/alliance-auth/"
+"teams/107430/it_IT/)\n"
+"Language: it_IT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: it_IT\n"
-"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2;\n"
 
 #: allianceauth_pve/admin.py:32 allianceauth_pve/api/schema.py:253
 msgid "Locking the roles setup requires exactly 1 roles setup."
@@ -199,8 +201,8 @@ msgstr "Il progetto di finanziamento non esiste o non è attivo."
 #: allianceauth_pve/api/schema.py:649
 msgid "Funding percentage is required when a funding project is specified."
 msgstr ""
-"La percentuale di finanziamento è obbligatoria quando è indicato un progetto"
-" di finanziamento."
+"La percentuale di finanziamento è obbligatoria quando è indicato un progetto "
+"di finanziamento."
 
 #: allianceauth_pve/api/schema.py:655
 msgid "Funding percentage must be between 1 and 100."
@@ -222,14 +224,14 @@ msgid ""
 "are 2 roles with 10 and 15, they'll receive 10/25 and 15/25 of the share "
 "value."
 msgstr ""
-"Valore relativo del ruolo. I valori delle quote sono calcolati usando questo"
-" campo. Se ci sono due ruoli con 10 e 15, riceveranno 10/25 e 15/25 "
+"Valore relativo del ruolo. I valori delle quote sono calcolati usando questo "
+"campo. Se ci sono due ruoli con 10 e 15, riceveranno 10/25 e 15/25 "
 "rispettivamente del valore della quota."
 
 #: allianceauth_pve/models.py:367 allianceauth_pve/models.py:422
 msgid ""
-"The maximum number of helped setup per day. If more are submitted, only this"
-" number is counted. 0 for deactivating helped setups."
+"The maximum number of helped setup per day. If more are submitted, only this "
+"number is counted. 0 for deactivating helped setups."
 msgstr ""
 "Numero massimo di setup assistiti al giorno. Se ne vengono inviati di più, "
 "viene conteggiato solo questo numero. 0 per disattivare i setup assistiti."
