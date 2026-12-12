@@ -30,8 +30,8 @@ importers:
         specifier: ^2.1.2
         version: 2.1.2
       datatables.net-react:
-        specifier: ^1.0.2
-        version: 1.0.2(datatables.net@3.1.4)
+        specifier: ^2.0.1
+        version: 2.0.1(datatables.net@3.1.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       i18next:
         specifier: ^26.5.10
         version: 26.5.10(typescript@5.9.3)
@@ -1041,10 +1041,13 @@ packages:
   datatables.net-columncontrol@2.1.2:
     resolution: {integrity: sha512-iy+nwFpbiyvbZbXRNs23XHsnK2zT2+jhwvjbwfiu6i7GxdsvU+xH1S3NlD8oINpAjCLC1LzQlE5uAiVJVk/03w==}
 
-  datatables.net-react@1.0.2:
-    resolution: {integrity: sha512-MED+7SEUYivb7E2jkgqGv/TpJpixdtgPmQs7Q7Kz//qwkCzjNdm8GHM3V5fwIc26NM4Q4aaR8dowujCZZE7HrQ==}
+  datatables.net-react@2.0.1:
+    resolution: {integrity: sha512-wzV4IVmh1ouAdi6xn5He0s0Xg2jlA8pMnoPukuSwdbly72pru9735dkF3tJq2Rep2VcbAOjy9xWZxthPYEJ65A==}
+    engines: {node: '>=12'}
     peerDependencies:
       datatables.net: ^3
+      react: ^18.3.1 || ^19
+      react-dom: ^18.3.1 || ^19
 
   datatables.net@3.1.4:
     resolution: {integrity: sha512-tnk14y/AOr0Z1d7avIUvCcOGgqZpeo7B6g6RQiycMQckEMq2FaaZTG1Q1xD6Kci5gpAvdjZInDmbscoiVSTyGw==}
@@ -2823,9 +2826,11 @@ snapshots:
     dependencies:
       datatables.net: 3.1.4
 
-  datatables.net-react@1.0.2(datatables.net@3.1.4):
+  datatables.net-react@2.0.1(datatables.net@3.1.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       datatables.net: 3.1.4
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
   datatables.net@3.1.4: {}
 
