@@ -1,5 +1,9 @@
-# Supply-chain settings mirrored from the machine-global config so they also
-# apply in CI and for other contributors.
+# packageManager in package.json must pin the exact pnpm version in Dependabot's
+# updater image (ARG PNPM_VERSION in
+# https://github.com/dependabot/dependabot-core/blob/main/npm_and_yarn/Dockerfile);
+# any other pnpm 12 version makes Dependabot jobs fail, see
+# https://github.com/dependabot/dependabot-core/issues/17187
+
 minimumReleaseAge: 10080
 minimumReleaseAgeIgnoreMissingTime: false
 trustPolicy: no-downgrade
@@ -7,7 +11,7 @@ trustPolicy: no-downgrade
 trustPolicyExclude:
   - "semver@6.3.1"
 
-# strictDepBuilds defaults to true in pnpm 11: any dependency with an install
+# strictDepBuilds defaults to true in pnpm 11+: any dependency with an install
 # script must be listed here or `pnpm install` exits non-zero.
 allowBuilds:
   "@swc/core": true # transitive via @vitejs/plugin-react
